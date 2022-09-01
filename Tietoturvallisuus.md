@@ -42,9 +42,9 @@ Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
 
 Todennäköisyyksiä pitää arvioida tilastojen ja datan perusteella. Miten useasti riski todennäköisesti realisoituu.
 
-* Äärimmäisen harvoin 0 pistettä
-* n. viiden vuoden sisällä 1 pistettä
-* 1-2 vuoden välein 2 pistettä
-* Useammin 3 pistettä
+* Äärimmäisen harvoin 1 pistettä
+* n. viiden vuoden sisällä 2 pistettä
+* 1-2 vuoden välein 3 pistettä
+* Useammin 4 pistettä
 
 ![riskienhallintakaavio](https://user-images.githubusercontent.com/111054270/187872569-e9cd176c-2a2d-48b3-9cd1-7928eb437566.png)
