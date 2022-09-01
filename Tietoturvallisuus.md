@@ -66,3 +66,10 @@ tietotekniset palvelut ylläpitävät kampusalueen verkkoja. Internet-yhteyksist
 
 ![rasekonverkonkaavio drawio](https://user-images.githubusercontent.com/111054270/187894694-53277a9d-20c4-4ef8-92bd-b7e721d57788.png)
 
+# Riskikartoitus
+
+Tehtävänä on lähteä oman ryhmän kanssa miettimään riskejä:
+* Mikä tapahtuma voisi vaarantaa tietoturvallisuuden?
+* Mihin tietoturvallisuuden osa-alueisiin se vaikuttaisi?
+ 
+Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin.
