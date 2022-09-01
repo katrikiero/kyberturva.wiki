@@ -13,7 +13,7 @@ Nykyisin ajatellaan, että näiden lisäksi on huolehdittava myös:
 
 ## Luottamuksellisuus
 
-Tiedot ovat vain niihin oikeutettujen henkilöiden käytössä. Käyttöoikeuksien hallinta tehdään tiedosto - tai tietokantakohtaisesti.
+Tiedot ovat vain niihin oikeutettujen henkilöiden käytössä. Käyttöoikeuksien hallinta tehdään tiedosto - tai tietokantakohtaisesti. 
 
 ## Eheys
 
@@ -21,5 +21,13 @@ Tiedot ovat paikkansa pitäviä  ja liittyvät toisiinsa oikealla tavalla.
 
 ## Käytettävyys
 
-Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse häviämään tai yhteydet tietovarastoihin eivät katkea liian pitkäksi aikaa.
+Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse häviämään tai yhteydet tietovarastoihin eivät katkea liian pitkäksi aikaa. Tämä on hyvin tilannesidonnaista - esim. sairaalassa puhutaan joskus jopa sekunneista.
+
+## Pääsynvalvonta
+
+Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja.
+
+## Kiistämättömyys
+
+Tiedetään, että kuka tietojärjestelmiä käyttää ja voidaan osoittaa, että kuka teki muutoksia tiedostoihin tai katseli niitä. Tietosuojalaki Suomessa perustuu EU:n tietosuojalakiin. Luotettava tunnistautuminen vaatisi nykyään pankkitunnistautumisen, mutta tämä ei ole käytössä esim. kaikissa verkkokaupoissa.
 
