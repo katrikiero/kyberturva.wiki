@@ -27,7 +27,7 @@ Tiedetään, että kuka tietojärjestelmiä käyttää ja voidaan osoittaa, ett�
 Tietoturvallisuuden ylläpito on osa riskienhallintaa. Siihen kuuluu riskien tunnistaminen (etsiminen), niiden vaikutusten arviointi (mitä vaikuttaa jos vahinko tapahtuu)
 
 ## Riskikartoitus
-Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit ja potentiaaliset riskit.
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit, potentiaaliset riskit ja tulevaisuus eli uhkakuvat.
 
 ## Vaikutusten arviointi
 Mitä vahingon tapahtuminen aiheuttaa organisaatiolle. Luokitus apuna:
@@ -36,4 +36,13 @@ Mitä vahingon tapahtuminen aiheuttaa organisaatiolle. Luokitus apuna:
 * Tavanomainen riski
 * Sietämätön riski
 
-Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä. 
+Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
+
+## Riskin realisoitumisen todennäköisyys
+
+Todennäköisyyksiä pitää arvioida tilastojen ja datan perusteella. Miten useasti riski todennäköisesti realisoituu.
+
+* Äärimmäisen harvoin 0 pistettä
+* n. viiden vuoden sisällä 1 pistettä
+* 1-2 vuoden välein 2 pistettä
+* Useammin 3 pistettä
