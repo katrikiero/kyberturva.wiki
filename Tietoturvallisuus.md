@@ -29,5 +29,5 @@ Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai ti
 
 ## Kiistämättömyys
 
-Tiedetään, että kuka tietojärjestelmiä käyttää ja voidaan osoittaa, että kuka teki muutoksia tiedostoihin tai katseli niitä. Tietosuojalaki Suomessa perustuu EU:n tietosuojalakiin. Luotettava tunnistautuminen vaatisi nykyään pankkitunnistautumisen, mutta tämä ei ole käytössä esim. kaikissa verkkokaupoissa.
+Tiedetään, että kuka tietojärjestelmiä käyttää ja voidaan osoittaa, että kuka teki muutoksia tiedostoihin tai katseli niitä. Tietosuojalaki Suomessa perustuu EU:n tietosuojalakiin. Luotettava tunnistautuminen vaatisi nykyään pankkitunnistautumisen, mutta tämä ei ole käytössä esim. kaikissa verkkokaupoissa. Lokijärjestelmät ja sähköinen tunnistus, autentikaatio (Authentication).
 
