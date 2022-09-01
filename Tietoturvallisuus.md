@@ -1,7 +1,6 @@
 # Tietoturvan määritelmä
 
 Tietoturvan klassiseen määritelmään kuuluu kolme eri osa-aluetta:
-
 1. Luottamuksellisuus (Confidentality)
 2. Eheys (Integrity)
 3. Käytettävyys/saavutettavuus (Availability)
@@ -12,7 +11,6 @@ Nykyisin ajatellaan, että näiden lisäksi on huolehdittava myös:
 5. Kiistämättömyydestä (Nonrepudiation) pitää olla lokiseuranta, jotta näkee esim. ketä on nähnyt tai tallentanut tietoja
 
 ## Luottamuksellisuus
-
 Tiedot ovat vain niihin oikeutettujen henkilöiden käytössä. Käyttöoikeuksien hallinta tehdään tiedosto - tai tietokantakohtaisesti. 
 
 ## Eheys
