@@ -48,3 +48,13 @@ Todennäköisyyksiä pitää arvioida tilastojen ja datan perusteella. Miten use
 * Useammin 4 pistettä
 
 ![riskienhallintakaavio](https://user-images.githubusercontent.com/111054270/187872569-e9cd176c-2a2d-48b3-9cd1-7928eb437566.png)
+
+Organisaation ylin johto määrittelee hyväksyttävän riskin rajat, eli kuinka yleinen tai vaikutuksiltaan suuri riski voidaan hyväksyä.
+
+## Riskeihin varautuminen
+
+Riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla.
+
+* Hyväksytään riski, eli otetaan tietoisesti riski, koska vahinko on vaaraton tai äärimmäisen harvinainen
+* Pienennetään riskiä tekemällä varotoimenpiteitä, ettei vahinkoa sattuisi -> varaudutaan
+* Siirretään riski jonkun muun kannettavaksi-> ulkoistaminen tai vastuuvakuutukset
