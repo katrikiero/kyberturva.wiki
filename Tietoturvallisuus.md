@@ -73,3 +73,5 @@ Tehtävänä on lähteä oman ryhmän kanssa miettimään riskejä:
 * Mihin tietoturvallisuuden osa-alueisiin se vaikuttaisi?
  
 Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin.
+
+Teimme ryhmän kanssa Mind Mapin, joka löytyy toisen ryhmäläisen Githubista: https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/docs/Pictures/TietoturvaMindMap.png
