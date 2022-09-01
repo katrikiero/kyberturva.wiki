@@ -31,6 +31,10 @@ Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai ti
 
 Tiedetään, että kuka tietojärjestelmiä käyttää ja voidaan osoittaa, että kuka teki muutoksia tiedostoihin tai katseli niitä. Tietosuojalaki Suomessa perustuu EU:n tietosuojalakiin. Luotettava tunnistautuminen vaatisi nykyään pankkitunnistautumisen, mutta tämä ei ole käytössä esim. kaikissa verkkokaupoissa. Lokijärjestelmät ja sähköinen tunnistus, autentikaatio (Authentication).
 
-# Riskien hallinta
+# Riskienhallinta
 
-Tietoturvallisuuden ylläpito on osa riskienhallintaa. Siihen kuuluu
+Tietoturvallisuuden ylläpito on osa riskienhallintaa. Siihen kuuluu riskien tunnistaminen (etsiminen), niiden vaikutusten arviointi (mitä vaikuttaa jos vahinko tapahtuu)
+
+## Riskikartoitus
+
+Mitä vahinkoja 
