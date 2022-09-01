@@ -46,3 +46,5 @@ Todennäköisyyksiä pitää arvioida tilastojen ja datan perusteella. Miten use
 * n. viiden vuoden sisällä 1 pistettä
 * 1-2 vuoden välein 2 pistettä
 * Useammin 3 pistettä
+
+![riskienhallintakaavio](https://user-images.githubusercontent.com/111054270/187872569-e9cd176c-2a2d-48b3-9cd1-7928eb437566.png)
