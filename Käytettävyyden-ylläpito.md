@@ -11,8 +11,10 @@ Varmuuskopioinnin suunittelussa huomioitavaa:
 * Differenatiaalivarmistus (differential bakcup): kaikki edellisen varmistuksen jälkeen muuttuneet tiedostot varmistetaan, muttei merkitä varmistetuiksi
 * Inkrementaalivarmistus (incremental backup): edellisen varmistuksen jälkeen muuttuneet tiedostot varmistetaan ja merkitään varmistetuiksi.
 
-# Palauttaminen
+## Palauttaminen
 
-Differentiaalistrategiassa palautetaan ensin täysvarmistus ja sitten viimeinen differntiaalivarmistus. ajan myyötä deifferentiaalivarmistusten ottamiseen tarvittava aika kasvaa ja kaikkia järjestelmiä ei voi käyttää silloin, kun varmistusta ollaan ottamassa.
+**Differentiaalistrategiassa** palautetaan ensin täysvarmistus ja sitten viimeinen differentiaalivarmistus. Ajan myötä differentiaalivarmistusten ottamiseen tarvittava aika kasvaa ja kaikkia järjestelmiä ei voi käyttää silloin, kun varmistusta ollaan ottamassa.
 
-Inkrementaalivamistuksessa palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä, kuin ne on otettu. Päivittäisen inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä", mutta palautusaika yleensä pidempi kuin viimeisen defferentiaalivarmistuksen tekniikassa.
+**Inkrementaalivarmistuksessa** palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä, kuin ne on otettu. Päivittäisen inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä", mutta palautusaika yleensä pidempi kuin viimeisen defferentiaalivarmistuksen tekniikassa.
+
+## Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot
