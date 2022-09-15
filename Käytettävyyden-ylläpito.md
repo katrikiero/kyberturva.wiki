@@ -20,4 +20,7 @@ Varmuuskopioinnin suunittelussa huomioitavaa:
 ## Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot
 
 Varmistuten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata:
-* 1. Vikasietoisilla levysalijärjestelmillä -> **RAID** (Redundant Array of Inexpensive Disks), esim. peilaus (mirroring) tai kahdennus (duplexing)
+
+* 1. Vikasietoisilla levysalijärjestelmillä -> **RAID** (Redundant Array of Inexpensive Disks), esim. peilaus (mirroring) tai kahdennus (duplexing) Lisää [Raidista täällä](https://en.wikipedia.org/wiki/Standard_RAID_levels).
+
+* 2. Ryvästämällä palvelimella (clustering): samat
