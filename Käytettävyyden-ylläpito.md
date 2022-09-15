@@ -1,6 +1,6 @@
 # Käytetävyyden ylläpito
 
-##Varmuuskopiot
+## Varmuuskopiot
 
 Varmuuskopioinnin suunittelussa huomioitavaa:
 
