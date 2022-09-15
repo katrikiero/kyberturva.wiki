@@ -28,3 +28,5 @@ Varmistuten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden
 3. Tapahtumakäsittelyä (transaction) tukevia tietokantoja käyttämällä: Tietokantaan tehdyt muutokset (CUD - Create, Update, Delete) kirjoitetaan tietokantatiedoston (database file) lisäksi erilliseen tapahtumalokitiedostoon (transaction log), joka sijoitetaan eri fyysiselle levylle tai palvelimelle kuin varsinainen tietokanta. Lisää [logeista täällä](https://en.wikipedia.org/wiki/Transaction_log).
 
 Palautus: Täysvarmistus + viimeinen differentiaalikopio / kaikki inkrementaalikopiot + häntäloki (tail log)
+
+**Palauttamista pitää säännöllisesti testata testiympäristössä**
