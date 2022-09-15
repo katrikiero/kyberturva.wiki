@@ -29,4 +29,4 @@ Varmistuten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden
 
 Palautus: Täysvarmistus + viimeinen differentiaalikopio / kaikki inkrementaalikopiot + häntäloki (tail log)
 
-**Palauttamista pitää säännöllisesti testata testiympäristössä**
+**Palauttamista pitää säännöllisesti testata testiympäristössä**, varmistus median sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
