@@ -14,9 +14,8 @@ Ryhmät muodostuvat työtehtävien tai organisaation rakenteen mukaan. Oikeudet 
 
 ![image](https://user-images.githubusercontent.com/111054270/198207379-e567b22e-6e15-4a09-8825-0e1d685a125f.png)
 
-Tietokantapalvelimen käyttäjät ovat Computer Management -alla:
+Tietokantapalvelimen löytyvät mm. Computer Management -alla:
 ![image](https://user-images.githubusercontent.com/111054270/198219638-083c6a2f-4aff-4043-a73e-76dc3eae6f51.png)
-
 
 
 Roolit - www-sivusto
