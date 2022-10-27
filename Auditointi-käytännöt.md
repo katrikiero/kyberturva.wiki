@@ -4,7 +4,7 @@ Käytännössä tämä voi tarkoittaa esim. sitä, että potilaalla on mahdollis
 
 **Event Wiever**
 
-Logien seurantaa voi tehdä Event Wieverilla, joka löytyy Server MAnager Tools:sta.
+Logien seurantaa voi tehdä Event Wieverilla, joka löytyy Server Manager Tools:sta.
 Auditointitiedot (security) näkyvät vain pääkäyttäjälle.
 
 ![image](https://user-images.githubusercontent.com/111054270/198237018-5906102c-0b72-4f22-9b59-ef4eac223f83.png)
@@ -18,3 +18,5 @@ Kuvakaappaukset, mistä löytyy auditoinnin päälle laittaminen hakemistoille:
 
 
 ![image](https://user-images.githubusercontent.com/111054270/198232990-83502b78-c4a7-4116-b5d9-dd4e948881d2.png)
+
+Lähteet: https://www.theseus.fi/bitstream/handle/10024/751629/Muhonen_Joonas.pdf?sequence=2
