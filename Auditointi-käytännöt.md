@@ -2,7 +2,9 @@ Auditoinnilla (auditing policy) parannetaan tietoturvaa, voidaan seurata tietotu
 
 Käytännössä tämä voi tarkoittaa esim. sitä, että potilaalla on mahdollisuus pyytää raportti siitä, että ketä hänen terveystietojaan on lukenut.
 
-Event Wiever - pystyy katsomaan logit
+**Event Wiever**
+
+Logien seurantaa voi tehdä Event Wieverilla, joka löytyy Server MAnager Tools:sta.
 Auditointitiedot (security) näkyvät vain pääkäyttäjälle.
 
 ![image](https://user-images.githubusercontent.com/111054270/198237018-5906102c-0b72-4f22-9b59-ef4eac223f83.png)
