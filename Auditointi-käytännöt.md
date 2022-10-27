@@ -1,6 +1,11 @@
-An auditing policy is important for maintaining security, detecting security incidents, and meeting compliance requirements.
+Auditoinnilla (auditing policy) parannetaan tietoturvaa, voidaan seurata tietoturvan toteutumista ja täytetään vaatimusten/lain mukaiset velvoitteet.
+
+Käytännössä tämä voi tarkoittaa esim. sitä, että potilaalla on mahdollisuus pyytää raportti siitä, että ketä hänen terveystietojaan on lukenut.
 
 Event Wiever - pystyy katsomaan logit
+Auditointitiedot (security) näkyvät vain pääkäyttäjälle.
+
+![image](https://user-images.githubusercontent.com/111054270/198237018-5906102c-0b72-4f22-9b59-ef4eac223f83.png)
 
 Kuvakaappaukset, mistä löytyy auditoinnin päälle laittaminen hakemistoille:
 
