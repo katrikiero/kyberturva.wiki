@@ -19,4 +19,4 @@ Kuvakaappaukset, mistä löytyy auditoinnin päälle laittaminen hakemistoille:
 
 ![image](https://user-images.githubusercontent.com/111054270/198232990-83502b78-c4a7-4116-b5d9-dd4e948881d2.png)
 
-Lähteet: https://www.theseus.fi/bitstream/handle/10024/751629/Muhonen_Joonas.pdf?sequence=2
+Lue: https://www.theseus.fi/bitstream/handle/10024/751629/Muhonen_Joonas.pdf?sequence=2
