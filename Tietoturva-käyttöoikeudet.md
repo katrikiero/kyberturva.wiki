@@ -34,6 +34,16 @@ Näkymä tietokantapalvelimen Computer Management/SQL Server -kohdasta:
 
 Tietokantapalvelimien tunnuksien ei kannata toimia tavallisten käyttäjien koneilla.
 
+## Kirjoja
+
+Kevin Mitnick
+Petteri Järvinen
+Mika Vainio ja Mika Hakala / Docendo
+
+Levyjen kryptaus
+
+[BitLocker](https://en.wikipedia.org/wiki/BitLocker)
+
 **Tunnus/kone - tiedostot/hakemistot**
 
 Serverit ja koneet, jotka liitetty samaan verkkoon. Myös Domain Controlleri, joka "eri lokerossa"
