@@ -40,9 +40,16 @@ Kevin Mitnick
 Petteri Järvinen
 Mika Vainio ja Mika Hakala / Docendo
 
-Levyjen kryptaus
+## Levyjen kryptaus
 
 [BitLocker](https://en.wikipedia.org/wiki/BitLocker)
+
+PGP
+[Pretty Good Privacy](https://en.wikipedia.org/wiki/Pretty_Good_Privacy)
+
+Lue lisää:
+[Tehtävä](https://sites.google.com/site/tietoturva54321/kryptaus/tietojen-salaaminen-kryptaamalla)
+
 
 **Tunnus/kone - tiedostot/hakemistot**
 
