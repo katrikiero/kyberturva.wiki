@@ -1,3 +1,17 @@
+**Hakemisto -oikeudet** oletuksena periytyvät.
+
+**Käyttäjäkohtaiset oikeudet:**
+Maksimissaan Modify
+Yleensä Read & Execute (Excecute tarvitaan, jotta tiedoston saa auki, sen on tiedoston suorittamista/excecute)
+
+Esim.
+
+Hallinto RX
+Varasto RXWD
+Administrator FC
+
+Kielto vahvempi, kuin käyttöoikeuden anto, eli jos hakemistoon on estetty kielto kaikilta (everyone), mutta Hallinnolle on annettu oikeudet, niin kielto on aina voimassa. Kieltoa harvoin tarvitaan.
+
 Henkilö --> kohde
 
 **Tunnus/kone - tiedostot/hakemistot**
