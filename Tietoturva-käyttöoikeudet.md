@@ -33,3 +33,9 @@ Tietokantapalvelimen löytyvät mm. Computer Management -alla:
 
 
 Roolit - www-sivusto
+
+Kaikissa AD -koneissa asetukset löytyvät Group Policy Management -alta.
+
+![image](https://user-images.githubusercontent.com/111054270/199669773-f26be7a9-d9bc-4a05-8e70-f13b92de39e6.png)
+
+![image](https://user-images.githubusercontent.com/111054270/199669839-f78f9ec0-a3ca-40c6-a2fb-37b7669f9b18.png)
