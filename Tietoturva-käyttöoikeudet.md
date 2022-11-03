@@ -4,11 +4,19 @@
 Maksimissaan Modify
 Yleensä Read & Execute (Excecute tarvitaan, jotta tiedoston saa auki, sen on tiedoston suorittamista/excecute)
 
-Käyttäjien salasanat kryptataan yksisuuntaisella kaavalla, eli sitä ei ole mitään mahdollisuutta selvittää matemaattisesti. Ainoa tapa on "pommittaa", eli käydä esim.  softalla läpi kaikki mahdolliset salasanat, esim. [L0phtCrack](https://en.wikipedia.org/wiki/L0phtCrack).
+## Salasanojen kryptaus
+
+Käyttäjien salasanat kryptataan yksisuuntaisella kaavalla, eli sitä ei ole mahdollisuutta selvittää matemaattisesti. Ainoa tapa on "pommittaa", eli käydä esim.  softalla läpi kaikki mahdolliset salasanat, esim. [L0phtCrack](https://en.wikipedia.org/wiki/L0phtCrack).
 
 Katso myös Rainbow table [täältä](https://en.wikipedia.org/wiki/Rainbow_table).
 
-Esim.
+cat /etc/shadow ja cat etc/psswd - näkee salasanat
+
+## Salasanapalvelut
+
+Erilaisilla salasanapalveluilla voi hallita suuria määriä salasanoja, esim. [KeePass](https://keepass.info/).
+
+Esim. oikeuksista:
 
 Hallinto RX
 Varasto RXWD
@@ -16,7 +24,15 @@ Administrator FC
 
 Kielto vahvempi, kuin käyttöoikeuden anto, eli jos hakemistoon on estetty kielto kaikilta (everyone), mutta Hallinnolle on annettu oikeudet, niin kielto on aina voimassa. Kieltoa harvoin tarvitaan.
 
-Henkilö --> kohde
+## Salasanat serverit
+
+Serverien kasauksessa salasanat dokumentoidaan. Ne voidaan helposti luoda esim. KeePass generaattorilla ja tallentaa.
+
+Näkymä tietokantapalvelimen Computer Management/SQL Server -kohdasta:
+
+![image](https://user-images.githubusercontent.com/111054270/199685483-59b358d9-894c-47f6-aeaf-82ee016bda15.png)
+
+Tietokantapalvelimien tunnuksien ei kannata toimia tavallisten käyttäjien koneilla.
 
 **Tunnus/kone - tiedostot/hakemistot**
 
