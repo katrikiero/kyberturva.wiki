@@ -4,9 +4,9 @@
 Maksimissaan Modify
 Yleensä Read & Execute (Excecute tarvitaan, jotta tiedoston saa auki, sen on tiedoston suorittamista/excecute)
 
-Käyttäjien salasanat kryptataan yksisuuntaisella kaavalla, eli sitä ei ole mitään mahdollisuutta selvittää matemaattisesti. Ainoa tapa on "pommittaa", eli käydä esim.  softalla läpi kaikki mahdolliset salasanat, esim. L0phtCrack.`https://en.wikipedia.org/wiki/L0phtCrack`
+Käyttäjien salasanat kryptataan yksisuuntaisella kaavalla, eli sitä ei ole mitään mahdollisuutta selvittää matemaattisesti. Ainoa tapa on "pommittaa", eli käydä esim.  softalla läpi kaikki mahdolliset salasanat, esim. [L0phtCrack](https://en.wikipedia.org/wiki/L0phtCrack).
 
-Katso myös Rainbow table [täältä.](https://en.wikipedia.org/wiki/Rainbow_table).
+Katso myös Rainbow table [täältä](https://en.wikipedia.org/wiki/Rainbow_table).
 
 Esim.
 
