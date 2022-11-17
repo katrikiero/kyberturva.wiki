@@ -16,15 +16,15 @@ Kryptaus muuntaa tekstin ns. salatekstiksi (ciphertext), eli tavallinen selkokie
 
 ## Salausohjelmia
 
-* [VeraCrypt](https://www.veracrypt.fr/en/Home.html) on avoimen lähdekoodin auditoitu ohjelma, improves on TrueCrypt, works on Mac and PC, and allows creation of encrypted containers
+* [VeraCrypt](https://www.veracrypt.fr/en/Home.html) on avoimen lähdekoodin auditoitu ohjelma, paranneltu versio TrueCryptistä, toimii PC:llä ja Mac:lla ja sallii salattujen konttien (containers) teon.
 
-* Bitlocker on Windowsiin sisäänrakennettu levyjen salausohjelma, maksullinen.
+* [BitLocker](https://en.wikipedia.org/wiki/BitLocker) on Windowsiin sisäänrakennettu levyjen salausohjelma, maksullinen.
 
-* Ciphershed is another TrueCrypt fork, works with old TrueCrypt containers, is slow with updates, and works on Mac, PC, and Linux
+* [Chiphershed](https://www.ciphershed.org/) on myös paranneltu versio TrueCryptistä, joka toimii vanhojen TrueCrypt -konttien kanssa, toimii Mac, PC ja Linux.
 
-* FileVault 2 is built into Mac OSX Lion and later, only allows full disk encryption, and is not open source
+* [FileVault 2](https://support.apple.com/fi-fi/HT204837) on sisäänrakennettu Mac OSX Lioniin ja uudempiin, sallii vain koko levyn salauksen, maksullinen.
 
-* LUKS is an open-source option for Linux, supports multiple algorithms, but does not offer much support for non-Linux systems
+* [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup) on avoimen lähdekoodin salausohjelma Linuxille, joka tukee monelaisia algoritmejä, mutta ei tarjoa paljon tukea muille järjestelmille.
 
 
 Tämä tehtävä tehtiin yhdessä @ffagerlund kanssa.
