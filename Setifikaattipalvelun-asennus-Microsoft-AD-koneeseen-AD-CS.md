@@ -47,11 +47,13 @@ Template -kohdasta näkee, että mitä sertifikaatteja palvelu pystyy tällä he
 
 ![image](https://user-images.githubusercontent.com/111054270/203722832-f0076f11-1d3b-4e73-b5d6-e0ad3b0ece5d.png)
 
-Sertifikaattia voi hakea koneen omaan ohjelmalla:
+Sertifikaattia voi hakea koneen omalla ohjelmalla:
 
 ![image](https://user-images.githubusercontent.com/111054270/203734634-6b72c82b-e7c5-4fff-b530-a84ae916cf08.png)
 
+![image](https://user-images.githubusercontent.com/111054270/203735200-76628600-a668-4666-ba5f-ea8c2f8b5d51.png)
+
 Löytyy myös selainpohjainen työkalu, jolla sertifikaatteja voidaan hallinnoida:
 
-![image](https://user-images.githubusercontent.com/111054270/203735200-76628600-a668-4666-ba5f-ea8c2f8b5d51.png)
+Microsoftin [Security](https://learn.microsoft.com/en-us/windows/security/) opiskelusivusto. 
 
