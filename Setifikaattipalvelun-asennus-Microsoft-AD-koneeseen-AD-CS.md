@@ -5,12 +5,13 @@ Lisätään AD-koneeseen itse rakennettu sisäinen sertifikaatti.
 * digitaaliset sertifikaatit (digital certificates)
 * digitaaliset allekirjoitusominaisuudet (digital signature)
 
+Sertifikaatilla voidaan varmistaa henkilön, laitteen tai palvelun identiteetti sitomalla se yksityiseen avaimeen (private key).
 
 Aihesta [Microsoftin sivuilla](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831740(v=ws.11))
 
-Sertifikaattijärjestelemissä on aina [pääsertifikaattipalvelin](https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/server-certs/install-the-certification-authority) (Certification Authority).
+Sertifikaattijärjestelmissä on aina [pääsertifikaattipalvelin](https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/server-certs/install-the-certification-authority) (Certification Authority).
 
-**Ennen sertifikaattipalvelun lisäämistä, kone pitää:**
+**Ennen sertifikaattipalvelun lisäämistä, AD-kone pitää:**
 * nimetä ja nimeä ei voi enää sen jälkeen muuttaa
 * konfiguroida
 * lisätä staattinen IP-osoite
