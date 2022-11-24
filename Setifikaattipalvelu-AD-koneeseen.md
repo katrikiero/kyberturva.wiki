@@ -24,8 +24,9 @@ Sertifikaattien hallinta löytyy asennuksen jälkeen Tools-valikon alta:
 
 ![image](https://user-images.githubusercontent.com/111054270/203722248-9611fadd-e3d8-4f08-879d-a09f4e187121.png)
 
-Template -kohdasta näkee, että mitä sertifikaatteja palvelu pystyy tällä hetkellä antamaan:
+Template -kohdasta näkee, että mitä sertifikaatteja palvelu pystyy tällä hetkellä antamaan. Niitä saa lisättyä lisää klikkaamalla kansion päällä oikealla ja valitsemalla "mananage".
 
+![image](https://user-images.githubusercontent.com/111054270/203722832-f0076f11-1d3b-4e73-b5d6-e0ad3b0ece5d.png)
 
 
 
