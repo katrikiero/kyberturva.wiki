@@ -7,7 +7,7 @@ Lisätään AD-koneeseen itse rakennettu sisäinen sertifikaatti.
 
 Sertifikaatilla voidaan varmistaa henkilön, laitteen tai palvelun identiteetti sitomalla se yksityiseen avaimeen (private key).
 
-Aihesta [Microsoftin sivuilla](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831740(v=ws.11))
+Aiheesta [Microsoftin sivuilla](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831740(v=ws.11))
 
 Sertifikaattijärjestelmissä on aina [pääsertifikaattipalvelin](https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/server-certs/install-the-certification-authority) (Certification Authority).
 
