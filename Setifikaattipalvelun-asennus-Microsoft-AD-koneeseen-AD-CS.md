@@ -23,6 +23,8 @@ Ohjeet yllä olevien asetusten tekmiseen löytyy [Core network components](https
 
 Sertifikaatit perustuvat hajautusalgoritmeihin. Microsoft on siirtynyt kokonaan SHA-1:stä SHA-2:een vuonna 2021. Lue lisää [SHA-2:sta](https://en.wikipedia.org/wiki/SHA-2) (Secure Hash Algorithm 2), joka koostuu kryptografisista hajautusalgoritmeistä (hashfunction). Sama suomeksi [täällä](https://fi.wikipedia.org/wiki/Hajautusalgoritmi).
 
+AD-koneelle lisätään ensin uusi CA-ominaisuus:
+
 ![image](https://user-images.githubusercontent.com/111054270/203719913-e725c342-d1d0-4d56-8445-46d5fdc5f51c.png)
 
 ![image](https://user-images.githubusercontent.com/111054270/203720853-55b286bf-d624-4b19-a31c-8aa309366262.png)
