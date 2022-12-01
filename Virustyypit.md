@@ -112,4 +112,5 @@ Eicar test file
 * Virustorjuntaohjelmat
 
 [F-secure](https://www.f-secure.com/fi) - Suomalainen
+
 [Kaspersky](https://www.kaspersky.com/) - Venäjällä kehitetty, nykyään Sveitsissä
