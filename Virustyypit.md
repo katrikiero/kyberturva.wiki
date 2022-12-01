@@ -102,4 +102,14 @@ Asennetaan F-Secure Policy Management Server: [F-Secure Policy Manager 15.30](ht
 Policy Management Server: Windows-palvelimet, Linux (Redhat, Suse, Debian)
 Policy Management Console: Windows-palvelimet ja työasemat, Linux (Redhat, Suse, Debian), AutoDiscover pohjainen client asennus ei toimi
 
+Spyware
+Riskware
+Malware
+Quarantine
+Endpoint detection
+Eicar test file
 
+* Virustorjuntaohjelmat
+
+[F-secure](https://www.f-secure.com/fi) - Suomalainen
+[Kaspersky](https://www.kaspersky.com/) - Venäjällä kehitetty, nykyään Sveitsissä
